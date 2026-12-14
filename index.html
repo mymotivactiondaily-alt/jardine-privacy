@@ -209,6 +209,36 @@
       hachés avec bcrypt. Aucun mot de passe n'est écrit dans les journaux serveur.
     </p>
 
+    <h2>9. Sécurité des données (Play Store)</h2>
+    <p>
+      Résumé des informations requises par Google Play pour la section
+      « Sécurité des données » de la fiche application :
+    </p>
+    <ul>
+      <li>
+        <strong>Données collectées :</strong> adresse e-mail (compte et authentification),
+        position géographique précise ou approximative (annonces à proximité),
+        photos (annonces publiées), messages privés (messagerie intégrée).
+        Voir la section 2 pour le détail complet.
+      </li>
+      <li>
+        <strong>Partage avec des tiers :</strong> les photos sont hébergées par
+        <strong>Cloudinary</strong> ; les données de compte, annonces et messages
+        sont stockées dans <strong>MongoDB Atlas</strong> (Paris, France — UE).
+        Aucune donnée n'est vendue ni partagée à des fins publicitaires (voir sections 3 et 4).
+      </li>
+      <li>
+        <strong>Chiffrement en transit :</strong> toutes les communications entre
+        l'application et nos serveurs sont chiffrées via <strong>HTTPS/TLS</strong>.
+      </li>
+      <li>
+        <strong>Droit de suppression :</strong> vous pouvez supprimer votre compte
+        et toutes vos données depuis l'application (Profil → Paramètres → Zone de Danger)
+        ou via la page dédiée :
+        <a href="delete-account.html">supprimer mon compte</a>.
+      </li>
+    </ul>
+
     <div class="footer">
       © 2026 Bruno Vederine — MMD. Tous droits réservés.<br />
       Autorité de contrôle : CNIL (France) —
